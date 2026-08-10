@@ -80,10 +80,9 @@ The final `MP4` URL, along with the custom generated thumbnails, is routed to th
 
 The ultimate goal of ReviewToMedia is completely hands-free content creation. Here is the final generated output live on the target platforms:
 
-<div align="center">
-  <img src="images/instagram-reel.png" alt="Instagram Reel Delivery" width="30%" />
-  <img src="images/youtube-short.png" alt="YouTube Short Delivery" 
-  width="30%" />
+<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 16px;">
+  <img src="images/instagram-reel.png" alt="Instagram Reel Delivery" style="max-height: 380px; width: auto;" />
+  <img src="images/youtube-short.png" alt="YouTube Short Delivery" style="max-height: 380px; width: auto;" />
 </div>
 
 ---
