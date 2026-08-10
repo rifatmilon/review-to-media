@@ -82,21 +82,17 @@ The ultimate goal of ReviewToMedia is completely hands-free content creation. Be
 
 ### 🎬 Generated Video Samples
 
-<div align="center">
-  <a href="videos/sample-0.mp4"><b>🎥 Play Sample Video 0 (sample-0.mp4)</b></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="videos/sample-1.mp4"><b>🎥 Play Sample Video 1 (sample-1.mp4)</b></a>
-</div>
+| 🎥 Sample Video 0 | 🎥 Sample Video 1 |
+| :---: | :---: |
+| [▶ Watch sample-0.mp4](videos/sample-0.mp4) | [▶ Watch sample-1.mp4](videos/sample-1.mp4) |
 
 <br/>
 
 ### 📲 Live Platform Delivery
 
-<div align="center">
-  <img src="images/instagram-reel.png" alt="Instagram Reel Delivery" height="350" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/youtube-short.png" alt="YouTube Short Delivery" height="350" />
-</div>
+| 📸 Instagram Reels Delivery | 🎬 YouTube Shorts Delivery |
+| :---: | :---: |
+| <img src="images/instagram-reel.png" alt="Instagram Reel Delivery" width="100%" /> | <img src="images/youtube-short.png" alt="YouTube Short Delivery" width="100%" /> |
 
 ---
 
