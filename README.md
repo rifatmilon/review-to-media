@@ -83,10 +83,6 @@ The ultimate goal of ReviewToMedia is completely hands-free content creation. He
 <div align="center">
   <img src="images/instagram-reel.png" alt="Instagram Reel Delivery" width="30%" />
   <img src="images/youtube-short.png" alt="YouTube Short Delivery" width="30%" />
-  <br/>
-  <br/>
-  <img src="images/instagram-profile.png" alt="Instagram Profile" width="45%" />
-  <img src="images/youtube-profile.png" alt="YouTube Profile" width="45%" />
 </div>
 
 ---
